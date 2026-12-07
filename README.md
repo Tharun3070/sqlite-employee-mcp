@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SQLite Employee MCP Server
 
 A Python MCP server that lets an MCP-compatible AI assistant search and manage employee records in SQLite.
@@ -79,3 +80,6 @@ python server.py
 - Dates should be supplied in ISO format (`YYYY-MM-DD`).
 - `list_employees` returns at most 200 rows per call; use `offset` to fetch later pages.
 - Back up the SQLite database before testing insert, update, or delete operations.
+=======
+# sqlite-employee-mcp
+>>>>>>> e40fe10a343ceaf6316687cb1f3bc33a1a4f2338
